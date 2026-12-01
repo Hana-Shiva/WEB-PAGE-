@@ -1,0 +1,91 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Login, welcome and failed containers */
+.login-container,
+.welcome-container,
+.failed-container {
+    width: 90%;
+    max-width: 400px;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+/* Form labels */
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #667eea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4c5fd5;
+}
+
+/* Failed page */
+.failed-container h1 {
+    color: #e63946;
+}
+
+/* Welcome page */
+.welcome-container h1 {
+    color: #2a9d8f;
+}
